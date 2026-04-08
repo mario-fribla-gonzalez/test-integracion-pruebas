@@ -1,0 +1,20 @@
+name: run-testing
+
+on:
+  workflow_call:
+
+  workflow_dispatch:
+
+jobs:
+  run-testing:
+    permissions:
+      contents: write
+      actions: read
+    uses: bci-seguros-devops/integrated-testing/.github/workflows/testing-run.yml@q1
+    with:
+      package-name:     "Branch_Name_Obligatorio"
+      deployment-name:  "Branch_Name_Obligatorio"
+      runjavaselenium:  false  # Opcional
+      runjmeter:        false  # Opcional  
+      runpostman:       false  # Opcional
+      runseleniumide:   false  # Opcional
