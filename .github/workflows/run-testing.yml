@@ -10,7 +10,7 @@ jobs:
     permissions:
       contents: write
       actions: read
-    uses: mario-fribla-gonzalez/integrated-testing/.github/workflows/testing-run.yml@main
+    uses: mario-fribla-gonzalez/reuse-integrated-testing/.github/workflows/testing-run.yml@main
     with:
       package-name:     "Branch_Name_Obligatorio"
       deployment-name:  "Branch_Name_Obligatorio"

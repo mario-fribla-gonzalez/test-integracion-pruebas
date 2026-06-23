@@ -144,22 +144,22 @@ Por ejemplo:
 Basado en el ejemplo anterior, solo ejecutaras las pruebas de **JavaSelenium** y **JMeter** para el proyecto (branch) **br_testing_simpleweb**.
 
 ### Como se ejecuta, post-configuración:
-Una vez configurado y realizado el **git push** de tu Branch(rama), deberás ir a github del repositorio https://github.com/mario-fribla-gonzalez/test-integracion-pruebas, a la opción **Action** del menú de Github.
+Una vez configurado y realizado el **git push** de tu Branch(rama), deberás ir a github del repositorio https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas, a la opción **Action** del menú de Github.
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action1.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action1.jpg)
 <BR>
 
 Una vez en esta opción (**Action**), se desplegará en el lado izquierdo los **Actions** disponibles para tu repositorio.
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action2.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action2.jpg)
 <BR>
 
 Deberá seleccionar o hacer Click en el Action **run-testing** y a su lado derecho de aparecerá un ComboBox llamado **Run workflow**.
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action3.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action3.jpg)
 <BR>
 
 Realizar Click en el ComboBox **Run workflow**, se desplegará 2 opciones:
@@ -167,47 +167,48 @@ Realizar Click en el ComboBox **Run workflow**, se desplegará 2 opciones:
 - 2do, el botón **Run workflow**
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action4.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action4.jpg)
 <BR>
 
 De la lista de **Branch**(rama) deberá seleccionar el Brach que corresponda ejecutar o el nombre del proyecto que debería denominarse **test/\<Proyecto>**. Para el proyecto ejemplo anterior, se deberá seleccionar **test/br_testing_simpleweb**.
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action5.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action6.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action5.jpg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action6.jpg)
 <BR>
 
 Una vez seleccionado, realizar un Click en el botón **Run Workflow**. Con esto se da comienzo a la Ejecución de las Pruebas del Branch seleccionado.
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action7.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action7.jpg)
 <BR>
 
 Para revisar la ejecución, deberás seleccionar nuevamente la opción **Action** del Menú.
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action1.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action1.jpg)
 <BR>
 
 Donde aparecerá la ejecución de tu Action para tu repositorio. Para el ejemplo anterior, sería para **test/br_testing_simpleweb**.
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action8.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action8.jpg)
 <BR>
 
 Para revisar el log's de la ejecución, realizar Click en **run-testing** de la ejecución de tu Branch **test/br_testing_simpleweb**. También, podrás Cancelar la ejecución del Workflow, haciendo Click en el botón **Cancel workflow**, Se recomienda realizar esta acción 2 o 3 veces para cancelar la ejecución del workflow. 
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action9.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action9.jpg)
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action10.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action10.jpg)
 <BR>
 
 Si la ejecución es exitosa, independiente del resultado del Testing ejecutado, el workflow deberá estar OK (ticket en color verde). Cualquier situación, informar para su revisión por ticket.
 <BR>
 
-![](https://github.com/mario-fribla-gonzalez/test-integracion-pruebas/blob/main/.github/workflows/imagen/action11.jpg)
+![](https://github.com/mario-fribla-gonzalez/wkf-test-integracion-pruebas/blob/main/.github/workflows/imagen/action11.jpg)
 <BR>
 
 
 ---
-Devops Mario Fribla Gonzalez
+Mario Fribla
 
+***DevOps***
